@@ -1,0 +1,61 @@
+{
+  "emakefun_md40": {
+    "md40_init": "初始MD40编码电机模块|I2C地址$addr",
+    "md40_motor_init_encoder": "将[V]编码电机设为[PPR]脉冲/转, 减速比[REDUCTION_RATION] [PHASE_RELATION]",
+    "md40_encoder_run_pwm_duty": "编码电机[V]以[SPEED]PWM 占空比[DIR]运行",
+    "md40_run_speed": "编码电机[V]以[SPEED]RPM 速度 [DIR]运行",
+    "md40_move": "编码电机[V]以[SPEED]RPM速度[DIR]转[ANGLE]度",
+    "md40_move_to": "编码电机[V]以[SPEED]RPM速度转到[ANGLE]度",
+    "md40_reset": "重置[V]编码电机",
+    "md40_encoder_stop": "停止[V]编码电机",
+    "md40_set_position_pid": "将[V]编码电机角度PID设为 P:$p I:$i D:$d",
+    "md40_set_speed_pid": "将[V]编码电机速度PID设为 P:$p I:$i D:$d",
+    "md40_get_pwm_duty": "编码电机[V]PWM 占空比",
+    "md40_get_speed": "编码电机[V]RPM 速度",
+    "md40_get_position": "编码电机[V]角度",
+    "md40_get_pulse_count": "编码电机[V]脉冲数",
+    "md40_get_state": "编码电机[V]状态",
+    "md40_dc_run_pwm_duty": "直流电机[V]以[SPEED]PWM 占空比[DIR]运行",
+    "md40_dc_stop": "停止[V]直流电机",
+    "E_ALL_VARS": {
+      "all": "全部",
+      "e0": "e0",
+      "e1": "e1",
+      "e2": "e2",
+      "e3": "e3"
+    },
+    "E_VARS": {
+      "e0": "e0",
+      "e1": "e1",
+      "e2": "e2",
+      "e3": "e3"
+    },
+    "D_ALL_VARS": {
+      "all": "全部",
+      "m0": "m0",
+      "m1": "m1",
+      "m2": "m2",
+      "m3": "m3"
+    },
+    "D_VARS": {
+      "m0": "m0",
+      "m1": "m1",
+      "m2": "m2",
+      "m3": "m3"
+    },
+    "CLOCKWISEE": {
+      "True": "顺时针",
+      "False": "逆时针"
+    },
+    "PHASE_RELATIONS": {
+      "A_LEAD": "A相领先",
+      "B_LEAD": "B相领先"
+    },
+    "groups": {
+      "编码电机设置": "编码电机设置",
+      "编码电机控制": "编码电机控制",
+      "编码电机获取": "编码电机获取",
+      "直流电机控制": "直流电机控制"
+    }
+  }
+}
