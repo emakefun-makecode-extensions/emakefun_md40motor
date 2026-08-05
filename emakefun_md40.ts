@@ -411,7 +411,7 @@ namespace emakefun {
     PHASE_RELATIONS.A_LEAD,
   ];
 
-  //% blockId="md40_init" block="初始MD40编码电机模块I2C地址$addr"
+  //% blockId="md40_init" block="初始化MD40编码电机模块I2C地址|$addr"
   //% addr.defl="0x16"
   //% weight=99
   //% inlineInputMode=inline
@@ -435,7 +435,7 @@ namespace emakefun {
   }
 
   //% blockId="md40_motor_init_encoder"
-  //% block="初始|$v|编码电机减速比|$reduction_ration|$ppr|脉冲/转|$phase_relation|相领先"
+  //% block="初始化|$v|编码电机减速比|$reduction_ration|$ppr|脉冲/转|$phase_relation|相领先"
   //% v.options="E_ALL_VARS" v.defl="E_ALL_VARS.all"
   //% ppr.min=12 ppr.max=24 ppr.defl=12
   //% reduction_ration.min=1 reduction_ration.max=180 reduction_ration.defl=90
