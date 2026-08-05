@@ -17,6 +17,12 @@
 3. 搜索"emakefun-md40"并点击"导入"
 4. 扩展将被添加到您的项目中
 
+## 案例
+
+1. [md40编码电机-电机转动](https://makecode.microbit.org/_KmwTMhgF7hWz)
+2. [md40编码电机-控制转动角度](https://makecode.microbit.org/_FUxYvM8V7Kgs)
+3. [md40直流电机](https://makecode.microbit.org/_9hiUjCVXqaL2)
+
 ## 使用说明
 
 ### 初始化模块
@@ -74,11 +80,13 @@ emakefun_md40.md40_dc_stop(emakefun_md40.D_ALL_VARS.all)
 ## 积木分类
 
 ### 编码电机设置
+
 - 初始化编码电机
 - 设置角度PID参数
 - 设置速度PID参数
 
 ### 编码电机控制
+
 - PWM占空比运行
 - 速度模式运行
 - 相对角度移动
@@ -87,6 +95,7 @@ emakefun_md40.md40_dc_stop(emakefun_md40.D_ALL_VARS.all)
 - 停止电机
 
 ### 编码电机获取
+
 - 获取PWM占空比
 - 获取RPM速度
 - 获取角度位置
@@ -94,20 +103,25 @@ emakefun_md40.md40_dc_stop(emakefun_md40.D_ALL_VARS.all)
 - 获取电机状态
 
 ### 直流电机控制
+
 - PWM占空比运行
 - 停止电机
 
 ## 技术细节
 
 ### I2C地址
+
 默认I2C地址为0x16。您可以在初始化模块时更改此地址。
 
 ### 电机索引
+
 - 编码电机：e0, e1, e2, e3
 - 直流电机：m0, m1, m2, m3
 
 ### 命令协议
+
 模块使用简单的I2C命令协议，不同功能有不同的寄存器地址：
+
 - 命令类型寄存器：0x11
 - 命令索引寄存器：0x12
 - 命令参数寄存器：0x13
@@ -116,6 +130,7 @@ emakefun_md40.md40_dc_stop(emakefun_md40.D_ALL_VARS.all)
 ## 示例项目
 
 ### 简单电机控制
+
 ```blocks
 // 初始化模块
 emakefun_md40.md40_init(0x16)
@@ -134,6 +149,7 @@ emakefun_md40.md40_encoder_stop(emakefun_md40.E_ALL_VARS.all)
 ```
 
 ### 位置控制示例
+
 ```blocks
 // 初始化模块
 emakefun_md40.md40_init(0x16)
